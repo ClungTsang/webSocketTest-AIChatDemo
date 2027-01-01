@@ -87,3 +87,12 @@ A: 检查WebSocket服务器是否运行，端口是否被占用
 ├── nginx.conf                        # Nginx配置
 └── Dockerfile                        # Docker配置
 ```
+
+## 项目状态（2027-01 批量整理）
+
+- 状态：沉睡（半年以上未更新）。本次仅补文档，未验证构建与运行；部署与运行状态未核实。
+- 用途：UE5 + WebSocket 连接案例：Vue 聊天界面与 Unreal Engine 5 通过 WebSocket 实时通信（README 明示）。
+- 技术栈：Vue ^3.5.13、Vite ^6.2.0、原生 WebSocket API（README 明示）；依赖含 marked、openai、ws。
+- 启动：`pnpm install` 后执行 `pnpm dev`。
+- 最后活跃：2025-04-09（最后提交日期）
+- 说明：依赖版本较旧，重新启用前需先核对依赖与构建环境。
